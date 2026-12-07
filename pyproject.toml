@@ -22,7 +22,7 @@ Homepage = "https://github.com/szl-holdings/szl-retrieval-bench"
 Source = "https://github.com/szl-holdings/szl-retrieval-bench"
 Issues = "https://github.com/szl-holdings/szl-retrieval-bench/issues"
 Changelog = "https://github.com/szl-holdings/szl-retrieval-bench/releases"
-Hugging Face = "https://huggingface.co/SZLHOLDINGS"
+"Hugging Face" = "https://huggingface.co/SZLHOLDINGS"
 
 
 [tool.setuptools.packages.find]
