@@ -29,7 +29,19 @@ hash-consistent **caller-declared** evidence. It does not verify factual truth,
 source identity, inference quality or eliminate general model hallucinations.
 It has no production model, Cloudflare, or Hugging Face runtime integration.
 
+## Scope and data boundary
+
+The synthetic answer fixture lane is synthetic-only and scores only caller-supplied synthetic question/answer fixtures. The optional citation control checks citations against hash-consistent caller-declared evidence. The evidence-admission ablation uses caller-declared `PASS | FAIL | UNKNOWN` axis states and returns `EVALUATED_OFFLINE`.
+
 ## Install and verify
+
+## What this is NOT
+
+- The optional citation control does not verify factual truth, source identity, or inference quality.
+- The optional citation control does not eliminate general model hallucinations.
+- The repository has no production model, Cloudflare, or Hugging Face runtime integration.
+- The evidence-admission adapter does not verify signatures, rights, or timestamps; `EVALUATED_OFFLINE` is not training or deployment authorization.
+- The admission input SHA-256 checksum is not a signature.
 
 ```
 pip install -e . pytest
