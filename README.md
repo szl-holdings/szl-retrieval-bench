@@ -33,6 +33,14 @@ It has no production model, Cloudflare, or Hugging Face runtime integration.
 
 The synthetic answer fixture lane is synthetic-only and scores only caller-supplied synthetic question/answer fixtures. The optional citation control checks citations against hash-consistent caller-declared evidence. The evidence-admission ablation uses caller-declared `PASS | FAIL | UNKNOWN` axis states and returns `EVALUATED_OFFLINE`.
 
+The optional [Clipstral offline evaluation lane](docs/clipstral-evaluation.md)
+adds a runnable local-only text/image adapter using pinned reviewed source and
+checkpoint bytes, plus content-bound embedding tables and cosine ranking.
+It compares Clipstral and Ovis rankings in their separate native dimensions
+under the existing common-input fairness gate. Missing weights fail closed;
+the tiny random-weight CPU smoke is not upstream model quality evidence.
+No GPU result, production serving or deployment authorization is implied.
+
 ## Install and verify
 
 ## What this is NOT

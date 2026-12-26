@@ -17,6 +17,16 @@ classifiers = [
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 
+[project.optional-dependencies]
+clipstral = [
+  "torch==2.14.0",
+  "torchvision==0.29.2",
+  "transformers==5.23.0",
+  "tokenizers==0.23.1",
+  "Pillow==13.0.0",
+  "opencv-python-headless==5.1.0.95",
+]
+
 [project.urls]
 Homepage = "https://github.com/szl-holdings/szl-retrieval-bench"
 Source = "https://github.com/szl-holdings/szl-retrieval-bench"
@@ -27,6 +37,9 @@ Changelog = "https://github.com/szl-holdings/szl-retrieval-bench/releases"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+"szl_retrieval_bench._vendor.clipstral" = ["LICENSE", "NOTICE", "source_manifest.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
