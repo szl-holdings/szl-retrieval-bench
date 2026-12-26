@@ -1,0 +1,56 @@
+{
+  "excluded_processor": "processing_mistral_contrastive.py (inherited URL/media fetching is not admitted)",
+  "license": "Apache-2.0",
+  "repo_id": "mistralai/Mistral-Multimodal-Embed-1B",
+  "revision": "bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff",
+  "schema": "szl.clipstral-source/v1",
+  "snapshot_files": {
+    "config.json": {
+      "bytes": 1100,
+      "sha256": "f8306d1cbdb96398bb60968cc9077f50b6b398c1a3d8c4812493248249b6fe65"
+    },
+    "model.safetensors": {
+      "bytes": 2483290508,
+      "sha256": "e1ce98fbbe92b6110f5ce54a6e3dcc80d045f0b85409c63fae2358eb36e00641"
+    },
+    "preprocessor_config.json": {
+      "bytes": 191,
+      "sha256": "045023a7b8ed56ffe6d284223e0fcaf8920076e4d4157f588fb154d8d6c24ab4"
+    },
+    "tokenizer.json": {
+      "bytes": 17078379,
+      "sha256": "4cf03ba7a9f5527b5fb6f948b14d683a17a12e152ff9c7195aef3964b2e98471"
+    },
+    "tokenizer_config.json": {
+      "bytes": 21040,
+      "sha256": "a55e663ce45dd79e88cf0360c67d6c37735851b3b77b9cb149ee22615e80a98a"
+    }
+  },
+  "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B/tree/bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff",
+  "vendored_files": {
+    "LICENSE": {
+      "bytes": 11341,
+      "sha256": "56c6305bcec42b766e93e39d38cdce24f61588719afee085d86c0fa741c20a61"
+    },
+    "__init__.py": {
+      "bytes": 87,
+      "sha256": "687174da14e7c0c3844ab80ae5da98ea4a976f76d69aae564b909aca2bf0e5bc"
+    },
+    "configuration_mistral_contrastive.py": {
+      "bytes": 3752,
+      "sha256": "1e66800303b96941504458cb4704c9e658d7d9439795ae58810c538206d4b5b5"
+    },
+    "image_processing_mistral_contrastive.py": {
+      "bytes": 4576,
+      "sha256": "a0a3f9da6d57882ee85efdec879272e693d066b1a715d577bdfa0ada270e5098"
+    },
+    "image_transforms.py": {
+      "bytes": 7138,
+      "sha256": "b1c0e9097bd99bc61200b321c97d3154fb962a88f34d7a4f5a7028ef0230fd45"
+    },
+    "modeling_mistral_contrastive.py": {
+      "bytes": 26522,
+      "sha256": "bfffb4d59837780fb2ba188c673549ba1bffa16d583c9e9a8692fd2d233457fe"
+    }
+  }
+}

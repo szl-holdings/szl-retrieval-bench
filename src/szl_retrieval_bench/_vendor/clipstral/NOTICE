@@ -1,0 +1,9 @@
+Mistral Multimodal Embed (Clipstral)
+Copyright Mistral AI and contributors.
+
+The four configuration/modeling/image-processing Python files and LICENSE
+are copied without modifications from mistralai/Mistral-Multimodal-Embed-1B,
+revision bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff, under Apache-2.0.
+The source_manifest.json records exact source and snapshot SHA-256 values.
+Package __init__.py files, the manifest, and the offline adapter are SZL additions.
+The URL-capable combined processor and video loader are intentionally not vendored.
