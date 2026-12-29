@@ -88,7 +88,7 @@ workloads in an OS-isolated process with network disabled and resource limits.
 ## Runtime and input budgets
 
 The `clipstral` optional extra records the exact direct dependencies used by the
-CPU smoke: Torch 2.14.0, TorchVision 0.29.2, Transformers 5.25.0,
+CPU smoke: Torch 2.16.0, TorchVision 0.29.2, Transformers 5.27.1,
 Tokenizers 0.23.3, Pillow 13.0.0 and OpenCV headless 5.1.0.95. Select a matching
 CPU/CUDA Torch distribution explicitly in a separate environment; installing
 the extra is not a GPU capacity check. For CPU, install Torch/TorchVision from
